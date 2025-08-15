@@ -10,3 +10,4 @@ Quickstart:
 5. Open http://localhost:3000
 
 This project is paper-first. Read the docs for IBKR setup.
+# Trading_app
